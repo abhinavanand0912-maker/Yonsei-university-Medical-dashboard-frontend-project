@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Medical Dashboard</title>
+    <link rel="stylesheet" href="project_dashboard.css">
+</head>
+<body>
+    <div class="container">
+    <aside class="sidebar">
+      <div class="logo">
+      <img src="C:\Users\abhin\OneDrive\Desktop\Materials\yonsei-university-logo-png_seeklogo-440424.webp" height="45px" width="45px">
+      <h2>YONSEI UNIVERSITY</h2>
+      </div>
+
+      <br><br><br>
+
+      <div class="profile">
+        <img src="C:\Users\abhin\OneDrive\Desktop\Materials\1763815815603.png" height="90px" width="90px">
+        <h4>ABHINAV ANAND</h4>
+        <h6>PHYSICIAN</h6>
+        <h6>(CARDIOLOGY DEPARTMENT)</h6>
+      </div>
+
+      <br><br><br>
+
+      <div class="streams">
+        <h3 id="selected">Dashboard</h3><br>
+        <h3>Appointments</h3><br>
+        <h3>Doctors</h3><br>
+        <h3>Patients</h3><br>
+        <h3>Reports</h3>
+      </div>
+
+      <div class="bottommenu">
+        <a>⚙️ Settings</a>
+        <a>🔒 Privacy</a>
+        <a>❓ Help</a>
+      </div>
+
+    </aside>
+
+    <main class="dashboard">
+
+        <div class="navbar">
+
+            <h1>DASHBOARD</h1>
+
+            <div class="search-box">
+                <input type="text" placeholder="Search...">
+                <button>🔍</button>
+            </div>
+
+            <div class="right-section">
+                <p>Contact us : 916087XXXX</p>
+                <p>
+                    <img src="https://asiasociety.org/sites/default/files/styles/1200w/public/K/korean-flag.jpg" width="25px" height="15px">
+                    Korean Republic
+                </p>
+            </div>
+
+        </div>
+
+        <div class="Instantsee">
+
+            <div class="card">
+                <h3>APPOINTMENTS TODAY</h3>
+                <p>165</p>
+            </div>
+
+            <div class="card" id="card1" >
+                <h3>REVENUE</h3>
+                <p>$5,706,836</p>
+            </div>
+
+            <div class="card" id="card2">
+                <h3>EMERGENCY CASES</h3>
+                <p>29</p>
+            </div>
+
+        </div>
+
+        <div class="middle">
+            <img src="C:\Users\abhin\OneDrive\Desktop\Materials\Code_Generated_Image.png" height="250px" width="500px">
+            <div>
+
+                <table class="noticeb">
+
+                    <tr>
+                        <th style="color:white; background:linear-gradient(135deg,#2563eb,#3b82f6);">
+                            NOTICE BOARD
+                        </th>
+                    </tr>
+
+                    <td height="200px">
+
+                        <marquee direction="up" scrollamount="1">
+
+                            <ul>
+
+                                <li>📢 Staff meeting on 5 June at 10:00 AM.</li>
+
+                                <li>🩸 Blood donation camp on 15 June.</li>
+
+                                <li>🏥 New MRI unit is now operational.</li>
+
+                                <li>👨‍⚕️ New cardiologist joining from 10 June.</li>
+
+                                <li>💉 Employee vaccination drive starts 20 June.</li>
+
+                                <li>⚠️ Network maintenance this Sunday.</li>
+
+                                <li>📋 Quarterly review meeting on 25 June.</li>
+
+                                <li>🚑 Emergency drill scheduled for 28 June.</li>
+
+                                <li>🧹 Ward sanitation inspection this week.</li>
+
+                                <li>🎓 Medical seminar on 30 June.</li>
+
+                            </ul>
+
+                        </marquee>
+
+                    </td>
+
+                </table>
+
+            </div>
+
+        </div>
+
+        <div class="maintables">
+
+            <div class="applist">
+
+                <h2>TODAY's APPOINTMENTS</h2>
+
+                <table class="apptable">
+
+                    <thead>
+                        <tr>
+                            <th>Patient ID</th>
+                            <th>Patient Name</th>
+                            <th>Time</th>
+                        </tr>
+                    </thead>
+
+                    <tr>
+                        <td>7042</td>
+                        <td>Kim you-jung</td>
+                        <td>9:30 AM</td>
+                    </tr>
+
+                    <tr>
+                        <td>8476</td>
+                        <td>Kim tae-ri</td>
+                        <td>10:20 AM</td>
+                    </tr>
+
+                    <tr>
+                        <td>3309</td>
+                        <td>Ahn se-jeong</td>
+                        <td>11:30 AM</td>
+                    </tr>
+
+                    <tr>
+                        <td>5048</td>
+                        <td>Kim ji-won</td>
+                        <td>12:15 PM</td>
+                    </tr>
+
+                </table>
+
+            </div>
+
+            <div class="reclist">
+
+                <h2>PATIENT RECORDS</h2>
+
+                <table class="rectable">
+
+                    <thead>
+                        <tr>
+                            <th>Patient ID</th>
+                            <th>Patient Name</th>
+                            <th>File</th>
+                        </tr>
+                    </thead>
+
+                    <tr>
+                        <td>7042</td>
+                        <td>Kim you-jung</td>
+                        <td><button>Download pdf</button></td>
+                    </tr>
+
+                    <tr>
+                        <td>8476</td>
+                        <td>Kim tae-ri</td>
+                        <td><button>Download pdf</button></td>
+                    </tr>
+
+                    <tr>
+                        <td>3309</td>
+                        <td>Ahn se-jeong</td>
+                        <td><button>Download pdf</button></td>
+                    </tr>
+
+                    <tr>
+                        <td>5048</td>
+                        <td>Kim ji-won</td>
+                        <td><button>Download pdf</button></td>
+                    </tr>
+
+                </table>
+
+            </div>
+
+        </div>
+
+    </main>
+
+    </div>
+</body>
+</html>
